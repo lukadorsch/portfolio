@@ -6,7 +6,7 @@ import Home from './pages/Home.jsx';
 import FlightSim from './pages/FlightSim.jsx';
 import Impressum from './pages/Impressum.jsx';
 import Datenschutz from './pages/Datenschutz.jsx';
-import '@fontsource-variable/inter';
+import '@fontsource-variable/plus-jakarta-sans';
 import '@fontsource-variable/space-grotesk';
 
 createRoot(document.getElementById('root')).render(
